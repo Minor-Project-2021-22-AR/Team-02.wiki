@@ -66,3 +66,7 @@
 1. Run continuously for at least 60 min after charging
 1. Modular
   
+# Technical Requirements
+
+
+
