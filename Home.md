@@ -9,4 +9,4 @@ Welcome to the Team-02 wiki!
 
 
 # Problem Statement
-**Two wheeled balancing robot**
+* **_Two wheeled balancing robot_**
