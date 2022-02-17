@@ -1,4 +1,4 @@
-## Stakeholders
+# Stakeholders
 1. Product manufacturers
 1. Product manager
 1. Product testers
@@ -13,7 +13,7 @@
 1. Students
 
 
-## Stakeholder Needs
+# Stakeholder Needs
 
  ###  General needs 
 1. The product should carry out its intended functions without fail.
@@ -40,7 +40,7 @@
 1. Once charged should run continuously for at least 60 min
 1. Should be modular.     
 
- ##  Requirements 
+ #  Requirements 
 1. Functional and complete
 1. Usable by teachers and students
 1. Learn and teach MSD
