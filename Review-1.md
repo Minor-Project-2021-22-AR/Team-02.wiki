@@ -65,7 +65,8 @@
 1. Low battery charge indication
 1. Run continuously for at least 60 min after charging
 1. Modular
-  
+1. Two wheels for mobility
+
 # Technical Requirements
 
 # Implementation Requirements
