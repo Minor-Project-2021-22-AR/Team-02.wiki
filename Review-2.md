@@ -1,7 +1,7 @@
-**# UML Diagrams**
+**UML Diagrams**
 
-**#Sequence Diagrams**
+**Sequence Diagrams**
 
-**# Conceptual Sketches  **
+**Conceptual Sketches**
 
-**# Bill Of Materials**
+**Bill Of Materials**
