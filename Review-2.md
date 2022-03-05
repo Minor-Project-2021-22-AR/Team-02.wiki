@@ -10,7 +10,8 @@
 
 
 # Conceptual Sketches
-![WhatsApp Image 2022-03-05 at 9 36 58 AM (1)](https://user-images.githubusercontent.com/54435664/156868959-cbf5c6c2-ae90-45cd-af4d-8f0ea24d82fd.jpeg)
+![WhatsApp Image 2022-03-05 at 9 36 58 AM (1)](https://user-images.githubusercontent.com/54435664/156869503-02c8a92a-06c3-4061-96c6-1b4ba892bcea.jpeg)
+
 ![WhatsApp Image 2022-03-05 at 10 53 13 AM](https://user-images.githubusercontent.com/54435664/156869411-269b38cb-5e5b-4a2d-84db-470945c3e7e4.jpeg)
 
 ![WhatsApp Image 2022-03-05 at 9 36 58 AM](https://user-images.githubusercontent.com/54435664/156868962-ff1906ff-43ba-484d-ae81-1a246ada700c.jpeg)
