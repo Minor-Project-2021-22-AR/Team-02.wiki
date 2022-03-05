@@ -10,6 +10,8 @@
 
 
 # Conceptual Sketches
+![WhatsApp Image 2022-03-05 at 9 36 58 AM (1)](https://user-images.githubusercontent.com/54435664/156868959-cbf5c6c2-ae90-45cd-af4d-8f0ea24d82fd.jpeg)
+![WhatsApp Image 2022-03-05 at 9 36 58 AM](https://user-images.githubusercontent.com/54435664/156868962-ff1906ff-43ba-484d-ae81-1a246ada700c.jpeg)
 
 # Bill Of Materials
 [Bill of materials.docx](https://github.com/Minor-Project-2021-22-AR/Team-02/files/8188086/Bill.of.materials.docx)
