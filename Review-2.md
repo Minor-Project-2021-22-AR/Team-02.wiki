@@ -6,6 +6,9 @@
 
 ## Sequence Diagram
 
+![WhatsApp Image 2022-03-05 at 7 13 55 AM](https://user-images.githubusercontent.com/99028973/156866636-ae811a2c-678b-425a-8660-21410224e94e.jpeg)
+
+
 # Conceptual Sketches
 
 # Bill Of Materials
